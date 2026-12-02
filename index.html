@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Enhancements -->
+    <title>Interest Rate Calculator</title>
+    <meta name="description" content="Calculate simple and compound interest easily using our Interest Rate Calculator. Enter your principal, interest rate, and time to calculate returns.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <header>
+        <h1>Interest Rate Calculator</h1>
+        <p>Calculate your interest quickly and easily.</p>
+    </header>
+
+    <main>
+        <div class="calculator">
+            <label for="principal">Principal Amount:</label>
+            <input type="number" id="principal" placeholder="Enter principal amount">
+
+            <label for="rate">Annual Interest Rate (%):</label>
+            <input type="number" id="rate" placeholder="Enter interest rate">
+
+            <label for="time">Time (Years):</label>
+            <input type="number" id="time" placeholder="Enter time in years">
+
+            <button id="calculate">Calculate Interest</button>
+
+            <div id="result">
+                <h2>Calculation Result</h2>
+                <p id="interest">Interest: </p>
+                <p id="total">Total Amount: </p>
+            </div>
+        </div>
+    </main>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
